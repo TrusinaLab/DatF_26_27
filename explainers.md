@@ -80,7 +80,7 @@ Here is an example:
 
 # first you define the fitting function:
 def fit(x, a, b):
-    return a * x **2 + b
+    return a * x**2 + b
 
 # then you fit it:
 popt, pcov = curve_fit(fit, xdata, ydata) # notice how this is another example of passing a function `fit` as argument in another function `curve_fit`
