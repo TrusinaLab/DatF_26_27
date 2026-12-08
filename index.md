@@ -41,3 +41,7 @@ Find assignment descriptions, data files for solving exercises, and project reso
 ## [Guides]({{ '/guides/' | relative_url }})
 
 Find setup guides and everyday commands for the course tools: VS Code, Terminal, Anaconda, and Git
+
+## [Explainers]({{ '/explainers/' | relative_url }})
+
+Find selected snippets and tips for required parts of the assignments
