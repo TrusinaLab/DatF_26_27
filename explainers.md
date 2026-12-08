@@ -68,3 +68,35 @@ def speed(distance: float, time: float) -> float:
     time_seconds = time / 1000
     return distance / time_seconds
 ```
+
+
+
+### Unpacking arguments to a function
+In the Mandatory Project Part 2, you need to propagate random values through a function. The problem is that you do not know how many arguments the user's function takes.
+You can solve this problem using the *unpacking operator*: `*`
+Here is an example:
+```python
+# Suppose you a fitting a function to some data using scipy's curve_fit
+
+# first you define the fitting function:
+def fit(x, a, b):
+    return a * x **2 + b
+
+# then you fit it:
+popt, pcov = curve_fit(fit, xdata, ydata) # notice how this is another example of passing a function `fit` as argument in another function `curve_fit`
+
+# Now `popt` is an array containing the optimal values of `a` and `b` in the same order as `fit` needs them
+
+# If we wanted to plot the fit function with the optimal parameter values we could do:
+plt.plot(xdata, fit(xdata, popt[0], popt[1]), "r-")
+
+# But a more flexible method is to "unpack" `popt` into the fit function using the `*` operator:
+plt.plot(xdata, fit(xdata, *popt), "r-")
+
+# Which gives the exact same result. In general, if an array/list/tuple has length N, we can put `*` in front and get: *arr -> arr[0], arr[1], ..., arr[N-1]
+
+# ----
+# The handy thing, is that if we later change `fit` to have more parameters, all the code below still runs - we are just unpacking say 3 instead of 2.
+# With the explicit `popt[0], popt[1]`, syntax however, we would always only get the first two and therefore an error.
+# ----
+```
