@@ -20,5 +20,9 @@ Assignment 2 - available from 30/11/2026; **submit 14/12/2026**
 
 Assignment 3 - available from 14/12/2026; **submit 04/01/2027**
 
+- [Assignment (.pdf)]({{ '/downloads/assignments/Assignment3.pdf' | relative_url }})
+- [Data For Exercises (.zip)]({{ '/downloads/materials/exercises3.zip' | relative_url }})
+- [Mandatory Project Part 3 (.zip)]({{ '/downloads/project/part3.zip' | relative_url }})
+
 Assignment 4 - available from 04/01/2027; **submit 11/01/2027**
 
